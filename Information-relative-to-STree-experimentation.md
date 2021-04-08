@@ -1,5 +1,4 @@
 # Information relative to STree experimentation
-# =============================================
 
 ## Random seeds used
 [57, 31, 1714, 17, 23, 79, 83, 97, 7, 1]
