@@ -8,6 +8,9 @@ Oblique Tree classifier based on SVM nodes. The nodes are built and splitted wit
 
 ![Stree](https://raw.github.com/doctorado-ml/stree/master/example.png)
 
+[[Information relative to STree experimentation]]
+
+
 ## Installation
 
 ```bash
