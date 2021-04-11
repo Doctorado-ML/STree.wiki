@@ -1,3 +1,8 @@
+## Time spent training
+[[Time Training Classifiers in seconds]]
+
+## Complexity information
+[[Complexity information (# nodes)]]
 
 ## Random seeds used
 [57, 31, 1714, 17, 23, 79, 83, 97, 7, 1]
@@ -24,7 +29,7 @@
 |ilpd-indian-liver             | {}|
 |ionosphere                    | {"C": 7, "gamma": 0.1, "kernel": "rbf", "max_iter": 1e4}|
 |iris                          | {}|
-|led-display                   | {"C": 1e4, "max_iter": 1000000.0}|
+|led-display                   | {}|
 |libras                        | {"C": 0.08, "max_iter": 1e4}|
 |low-res-spect                 | {"C": 0.05, "max_iter": 1e4}|
 |lymphography                  | {"C": 0.05, "max_iter": 1e4}|
